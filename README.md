@@ -7,7 +7,7 @@ Reads the Psy-Q SYM debug records some N64 ROMs still carry and writes their fun
 ## Install
 
 ```sh
-pip install git+https://github.com/AbuN64/psyq-sym-64
+pip install git+https://github.com/MoAttic/PsyqSym64
 ```
 
 ## Usage
