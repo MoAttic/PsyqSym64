@@ -58,4 +58,5 @@ def sample():
 
 
 if __name__ == "__main__":
+    # @PersistentWrite: records.sym is the fixture file the tests read after a restart
     Path(__file__).with_name("records.sym").write_bytes(sample())
